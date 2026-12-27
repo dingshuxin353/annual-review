@@ -1,0 +1,20 @@
+# Local tooling
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+
+# Personal review projects and exports
+review.json
+private/
+private-images/
+public-images/
+index.html
+cards.html
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp

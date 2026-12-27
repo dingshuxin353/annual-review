@@ -1,0 +1,18 @@
+<button type="button" id="share">分享图 ↗</button>
+<dialog id="album" aria-labelledby="album-title">
+  <button id="close-album" aria-label="关闭分享图" autofocus>×</button>
+  <div class="album-layout">
+    <div class="proof">
+      <img id="proof-image" alt="" hidden>
+      <p id="proof-state" role="status">正在排版…</p>
+    </div>
+    <div class="album-actions">
+      <h2 id="album-title">保存分享图</h2>
+      <div id="thumbnails" role="group" aria-label="选择分享图"></div>
+      <div class="downloads">
+        <a id="save-card" download>保存这张</a>
+        <a id="save-album" download></a>
+      </div>
+    </div>
+  </div>
+</dialog>

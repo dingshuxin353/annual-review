@@ -1,0 +1,4 @@
+interface:
+  display_name: "写给你的年度回顾"
+  short_description: "从本机对话、用量或自选资料制作私人年度回顾和可分享的图片"
+  default_prompt: "请用 $annual-review 帮我回顾今年，先确认我想使用的资料和希望得到的成品。"
